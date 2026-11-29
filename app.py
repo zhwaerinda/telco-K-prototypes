@@ -21,7 +21,7 @@ from sklearn.metrics import adjusted_rand_score, silhouette_score
 # ----------------------------------------------------------------------------
 # Konfigurasi
 # ----------------------------------------------------------------------------
-st.set_page_config(page_title="Segmentasi Pelanggan Telco", page_icon="📡", layout="wide")
+st.set_page_config(page_title="📱Segmentasi Pelanggan Telco 📡", page_icon="📡", layout="wide")
 
 SEED = 42
 NUM = ["tenure", "MonthlyCharges", "TotalCharges"]
@@ -257,7 +257,7 @@ st.markdown(
     <style>
     .block-container {padding-top: 2rem;}
     div[data-testid="stMetric"] {border-radius: 10px;}
-    .hero {padding: 1.1rem 1.4rem; border-radius: 12px; background: linear-gradient(120deg,#0f172a,#1d4ed8); color: #fff;}
+    .hero {padding: 1.1rem 1.4rem; border-radius: 12px; background: linear-gradient(135deg, #9d174d, #f472b6); color: #fff;}
     .hero h1 {margin: 0; font-size: 1.9rem; color: #fff;}
     .hero p {margin: .3rem 0 0 0; opacity: .9;}
     </style>
