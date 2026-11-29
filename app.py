@@ -21,7 +21,7 @@ from sklearn.metrics import adjusted_rand_score, silhouette_score
 # ----------------------------------------------------------------------------
 # Konfigurasi
 # ----------------------------------------------------------------------------
-st.set_page_config(page_title="📱Segmentasi Pelanggan Telco 📡", page_icon="📡", layout="wide")
+st.set_page_config(page_title="Segmentasi Pelanggan Telco", page_icon="📡", layout="wide")
 
 SEED = 42
 NUM = ["tenure", "MonthlyCharges", "TotalCharges"]
@@ -318,7 +318,7 @@ if fit:
 # 6. Halaman
 # ----------------------------------------------------------------------------
 st.markdown(
-    '<div class="hero"><h1>Segmentasi Pelanggan Telco</h1>'
+    '<div class="hero"><h1>hero"><h1>Segmentasi Pelanggan Telco</h1></h1>'
     '<p>Mengelompokkan pelanggan dengan K-Prototypes (data campuran numerik dan kategorik) '
     'untuk menemukan segmen berisiko churn dan menyusun strategi retensi.</p></div>', unsafe_allow_html=True)
 st.write("")
