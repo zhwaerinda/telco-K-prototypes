@@ -318,7 +318,7 @@ if fit:
 # 6. Halaman
 # ----------------------------------------------------------------------------
 st.markdown(
-    '<div class="hero">><h1>Segmentasi Pelanggan Telco</h1></h1>'
+    '<div class="hero">>h1>Segmentasi Pelanggan Telco</h1></h1>'
     '<p>Mengelompokkan pelanggan dengan K-Prototypes (data campuran numerik dan kategorik) '
     'untuk menemukan segmen berisiko churn dan menyusun strategi retensi.</p></div>', unsafe_allow_html=True)
 st.write("")
